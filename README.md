@@ -215,7 +215,8 @@ The project is divided into **four parts**, allowing me to apply Power BI  conce
 | Part 3       | ✅ Completed    |
 | Part 4       | ✅ Completed    |
 
-I have completed all Four-Part  Power BI  Project of the_Maji_Ndogo Project.(The completed  project notebooks stored in the [`notebooks`](./notebooks/) folder)
+I have completed all Four-Part  Power BI  Project of the_Maji_Ndogo Project.(The completed  project notebooks stored in the * [Public_dashboard Final.pbix](notebooks/Public_dashboard%20Final.pbix)
+* [nagi 3.pbix](notebooks/nagi%203.pbix) folder)
 
 ---
 
@@ -236,7 +237,8 @@ Throughout My power BI journey, I have  developed skills in:
 
 My practical project work is being developed using ** Power BI **.
 
-The completed  project notebooks stored in the [`notebooks`](./notebooks/) folder.
+The completed  project notebooks stored in the * [Public_dashboard Final.pbix](notebooks/Public_dashboard%20Final.pbix)
+* [nagi 3.pbix](notebooks/nagi%203.pbix) folder.
 
 # other Professional Foundation courses 
 through out my journey I have taken all the relevant professional foundation courses alongside my Technical courses 
