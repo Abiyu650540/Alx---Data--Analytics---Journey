@@ -143,7 +143,7 @@ The project is divided into **four parts**, allowing me to apply the SQL concept
 | Part 3       | ✅ Completed    |
 | Part 4       | ✅ Completed    |
 
-I have completed all Four-Part SQL Project of the_Maji_Ndogo Project.(The completed  project notebooks stored in the [notebooks/maji_ndogo_part1.ipynb) folder)
+I have completed all Four-Part SQL Project of the_Maji_Ndogo Project.(The completed  project notebooks stored in the [notebooks/maji_ndogo_part1.ipynb](notebooks/maji_ndogo_part1.ipynb) folder)
 
 ---
 
@@ -173,7 +173,7 @@ Throughout this journey, I have developed skills in:
 
 My practical project work was  developed using **Jupyter Notebook**.
 
-The completed  project notebooks stored in the [notebooks/maji_ndogo_part1.ipynb) folder.
+The completed  project notebooks stored in the [notebooks/maji_ndogo_part1.ipynb](notebooks/maji_ndogo_part1.ipynb) folder.
 
 ### 4. **Power BI for Data Analytics**
 
