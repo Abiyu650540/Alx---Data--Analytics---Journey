@@ -28,9 +28,9 @@ My journey so far has followed this progression:
 ↓
 **Practical SQL Project**
 ↓
-**Project Part 4 — Current Stage**
-
----
+**Power BI for Data Analytics**
+↓
+** and other Professional Foundation courses  **
 
 ## 📚 What I Have Learned
 
@@ -73,7 +73,7 @@ This stage helped me understand the analytical workflow:
 
 ### 3. SQL & Databases
 
-I then moved into SQL, where I began working with databases and structured data.
+I then moved into SQL, where I have worked  with databases and structured data.
 
 My SQL learning has included:
 
@@ -143,13 +143,13 @@ The project is divided into **four parts**, allowing me to apply the SQL concept
 | Part 3       | ✅ Completed    |
 | Part 4       | ✅ Completed    |
 
-I have completed all the four parts of the_Maji_Ndogo Project.
+I have completed all Four-Part SQL Project of the_Maji_Ndogo Project.(The completed  project notebooks stored in the [`notebooks`](./notebooks/) folder)
 
 ---
 
 # 🛠️ Tools & Skills
 
-Throughout this journey, I have been developing skills in:
+Throughout this journey, I have developed skills in:
 
 * SQL
 * MySQL
@@ -171,12 +171,76 @@ Throughout this journey, I have been developing skills in:
 
 # 📓 Project Work
 
-My practical project work is being developed using **Jupyter Notebook**.
+My practical project work was  developed using **Jupyter Notebook**.
 
-The completed  project notebooks will be stored in the [`notebooks`](./notebooks/) folder.
+The completed  project notebooks stored in the [`notebooks`](./notebooks/) folder.
 
+### 4. **Power BI for Data Analytics**
+
+I then moved into Power BI for Data Analytics, where I began turning structured data and database tables into interactive visuals and reports.
+
+My Power BI for Data Analytics learning has included:
+
+#### Getting Started & Sharing Insights
+* Installing Microsoft Power BI on Windows and learning the Power BI interface
+* Importing data, connecting to a database, and sharing insights (Parts I & II)
+* Practicing data exploration with transit data and completing the *Visualizing the Currents of Change in Maji Ndogo* integrated project overview
+
+#### Visual Storytelling, Design & Dashboards
+* Visual storytelling, EPIC conversations, and crafting data stories
+* Design for impactful communication, visual perception, accessibility, and presentation design principles (including layout and composition in Google Slides)
+* Dashboard and report design principles, creating visuals, and building line, column, composition, scatter/bubble, and map charts
+
+#### Formatting, Data Modeling & Power Query Transformations
+* Formatting visuals, working with colors, fonts, and themes, and applying conditional formatting
+* Data modeling concepts, Data Model View, relationships and cardinality, and handling relationship challenges
+* Data cleaning and transformation in Power Query Editor, including removing missing values, errors, and duplicates, changing data types, splitting/replacing values, analyzing data profiles, and pivoting tables
+
+#### Calculations & Aggregations with DAX
+* Writing DAX calculated columns, concatenating strings, and using DAX data types, operators, variables, control flow/string functions, and the `RELATED` function
+* Creating calculated tables (such as a simple year table and unique value/description tables) and aggregating data with newly created tables
+* Building simple, quick, and compound DAX measures alongside the *Moulding Data into Visual Stories in Maji Ndogo* milestone
+
+
+# 🚀 Four-Part Power BI  Project
+
+The project is divided into **four parts**, allowing me to apply Power BI  concepts I learn throughout the curriculum to a practical data problem.
+
+### Project Progress
+
+| Project Part | Status         |
+| ------------ | -------------- |
+| Part 1       | ✅ Completed    |
+| Part 2       | ✅ Completed    |
+| Part 3       | ✅ Completed    |
+| Part 4       | ✅ Completed    |
+
+I have completed all Four-Part  Power BI  Project of the_Maji_Ndogo Project.(The completed  project notebooks stored in the [`notebooks`](./notebooks/) folder)
 
 ---
+
+# 🛠️ Tools & Skills
+
+Throughout My power BI journey, I have  developed skills in:
+
+* Power BI
+* Power Query
+* DAX (Data Analysis Expressions)
+* Data Modeling & Relationships
+* Data Transformation & Cleaning
+* Dashboard & Report Design
+* Visual Storytelling & Data Communication
+---
+
+# 📓 Project Work
+
+My practical project work is being developed using ** Power BI **.
+
+The completed  project notebooks stored in the [`notebooks`](./notebooks/) folder.
+
+# other Professional Foundation courses 
+through out my journey I have taken all the relevant professional foundation courses alongside my Technical courses 
+
 
 # 📝 Work Log
 
@@ -189,46 +253,21 @@ The work log contains reflections on:
 * Challenges I encountered
 * What I learned from those challenges
 * Important highlights
-* The next stage of my learning
+* Where am I
 
 ### Work Log
 
+### Work Log
 * [Week 01 — Starting My ALX Journey](./work-log/week-01.md)
-* [Week 02-Data and AI Litracy Foundation](./work-log/work-log/week-02.md)
-* [Month 01 — Data Analysis with Spreadsheets](./work-log/work-log/work-log/month-01-spreadsheets.md)
-* [Month 02 — SQL & Four-Part Project](./work-log/work-log/work-log/work-log/month-02-sql-and-project.md)
-* [SQL Project Part 4 completed ](./work-log/work-log/work-log/work-log/work-log/current-progress-part-4.md)
-
----
-
-# 📈 Current Focus
-
-
-### Current Status
-
-**SQL Curriculum:** ✅ Completed
-
-**Project Part 1:** ✅
-
-**Project Part 2:** ✅
-
-**Project Part 3:** ✅
-
-**Project Part 4:** ✅
-
----
+* [Week 02 — Data and AI Literacy Foundation](./work-log/week-02.md)
+* [Month 01 — Data Analysis with Spreadsheets](./work-log/month-01-spreadsheets.md)
+* [Month 02 — SQL & Four-Part Project](./work-log/month-02-sql-and-project.md)
+* [SQL Project Part 4 Completed](./work-log/current-progress-part-4.md)
+* [Power BI & Visual Data Analytics](./work-log/power-bi-and-dashboards.md)
+* [Professional Foundations & Program Completion](./work-log/professional-foundations.md)
 ## Current Status and Next Steps
 
-I have completed all four parts of my practical SQL project.
-
-My ALX Data Analytics journey is still in progress. My next learning stages are:
-
-1. **Power BI for Data Analytics** — data modeling, Power Query, DAX, dashboards, and reporting.
-2. **Teamwork & Agile Workflows** — collaboration, Agile principles, and team-based problem-solving.
-3. **Career Exploration & Professional Identity** — professional development and career planning.
-
-These courses are currently listed as coming soon on my ALX learning platform.
-
+Graduated From Data Analytics Program completing all courses and requirements .
 ---
 
 ## 💡 Learning Philosophy
@@ -244,27 +283,23 @@ This repository is therefore a record not only of what I have completed, but als
 ## 📌 Repository Structure
 
 ```text
-alx-data-analytics-journey/
-│
+Alx---Data--Analytics---Journey/
+├── .gitignore
 ├── README.md
-│
+├── maji_ndogo_part1.ipynb
 ├── work-log/
 │   ├── week-01.md
 │   ├── week-02.md
 │   ├── month-01-spreadsheets.md
 │   ├── month-02-sql-and-project.md
-│   └── current-progress-part-4.md
-│
+│   ├── current-progress-part-4.md
+│   ├── power-bi-and-dashboards.md
+│   └── professional-foundations.md
 └── notebooks/
-    └── sql-project-part-4.ipynb
-```
+    ├── sql-project-part-4.ipynb
+    ├── power-bi-project-part-1.pbix
+    ├── power-bi-project-part-2.pbix
+    ├── power-bi-project-part-3.pbix
+    └── power-bi-project-part-4.pbix
 
 ---
-
-### 🔄 This Portfolio Is a Work in Progress
-
-This repository will continue to evolve as I progress through my Data Analytics journey.
-
-**four project parts completed.
-# Alx---Data--Analytics---Journey
-My learning journey and work log for the ALX Data Analytics course.
